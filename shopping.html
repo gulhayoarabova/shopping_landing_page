@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./shopping.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="nav">
+        <ul>
+          <li>Роллы</li>
+          <li>Запеченные роллы</li>
+          <li>Горячие роллы</li>
+          <li>Сеты</li>
+          <li>Закуски</li>
+          <li>Wok</li>
+          <li>Пицца</li>
+          <li>Напитки</li>
+        </ul>
+        <div class="mobile_btns">
+          <button>Delivery</button>
+          <button>Take out</button>
+        </div>
+      </div>
+      <main>
+        <div class="left">
+          <form action="">
+            <!-- one -->
+            <div class="contact_container">
+              <p>Контактные данные</p>
+              <div class="contact_details">
+                <input type="text" placeholder="Your name" />
+                <input type="text" placeholder="Your phone number" />
+              </div>
+            </div>
+
+            <!-- two -->
+            <div class="addres_delivery_container">
+              <p>Delivery address</p>
+              <div class="btn_s">
+                <button>Delivery</button>
+                <button>Pick up</button>
+              </div>
+              <input type="text" placeholder="street/flat" class="street" />
+              <div class="adress_details">
+                <input type="text" placeholder="flat" />
+                <input type="text" placeholder="floor" />
+                <input type="text" placeholder="podyezd" />
+                <input type="text" placeholder="domophone" />
+              </div>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387196.0766074926!2d-74.30914666866425!3d40.69667270437432!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1757584519187!5m2!1sen!2s"
+                width="95%"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <!-- three -->
+            <div class="time_container">
+              <p>Time</p>
+              <div class="date_time">
+                <input type="date" />
+                <input type="time" />
+              </div>
+            </div>
+
+            <!-- four -->
+            <div class="comment_container">
+              <p>Comment</p>
+              <textarea
+                name=""
+                id=""
+                placeholder="Type your message"
+                rows="10"
+              ></textarea>
+            </div>
+          </form>
+        </div>
+        <div class="right">
+          <h3>Your order</h3>
+          <div class="ordered_products">
+            <div class="product">
+              <img src="./фото_продукта.png" alt="" />
+              <ul>
+                <li>Rolls</li>
+                <li>205g. | 105cal</li>
+                <li>
+                  <button>+</button>
+                  <span>1</span>
+                  <button>-</button>
+                </li>
+              </ul>
+              <div class="last">
+                <span>$123 <button>x</button> </span>
+              </div>
+            </div>
+
+            <div class="product">
+              <img src="./фото_продукта.png" alt="" />
+              <ul>
+                <li>Rolls</li>
+                <li>205g. | 105cal</li>
+                <li>
+                  <button>+</button>
+                  <span>1</span>
+                  <button>-</button>
+                </li>
+              </ul>
+              <div class="last">
+                <span>$123 <button>x</button> </span>
+              </div>
+            </div>
+
+            <div class="product">
+              <img src="./фото_продукта.png" alt="" />
+              <ul>
+                <li>Rolls</li>
+                <li>205g. | 105cal</li>
+                <li>
+                  <button>+</button>
+                  <span>1</span>
+                  <button>-</button>
+                </li>
+              </ul>
+              <div class="last">
+                <span>$123 <button>x</button> </span>
+              </div>
+            </div>
+
+            <div class="order">
+              <button>Order your food</button>
+              <ul>
+                <li>$124</li>
+                <li>$111</li>
+              </ul>
+            </div>
+          </div>
+          <div class="promocode">
+            <p>Promocode</p>
+            <div class="promocode_btns">
+              <input type="text" placeholder="promocode" />
+              <button class="insert">Insert</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
